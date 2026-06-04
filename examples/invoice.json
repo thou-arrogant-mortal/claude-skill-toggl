@@ -1,0 +1,14 @@
+{
+  "number": "INV-2026-014",
+  "from": "TrustBNK Oy\nMannerheimintie 1\n00100 Helsinki\nVAT FI12345678",
+  "to": "Acme Corp\n123 Market Street\nSan Francisco, CA",
+  "currency": "EUR",
+  "rate": 120,
+  "tax_percent": 25.5,
+  "group": "day",
+  "notes": "Payment terms: Net 14 days.\nIBAN: FI00 0000 0000 0000 00\nBIC: NDEAFIHH",
+  "rates": {
+    "Acme Corp - Backend": 130,
+    "Acme Corp - Advisory": 180
+  }
+}

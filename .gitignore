@@ -1,0 +1,20 @@
+# Built binary (rebuild with: go build -o bin/toggl ./cmd/toggl)
+# NOTE: keep this scoped to /bin so it does NOT match the cmd/toggl or
+# internal/toggl source directories.
+/bin/
+/toggl
+
+# Generated reports / invoices — never commit client data
+*.pdf
+
+# Local secrets and per-client invoice configs (the example one is tracked)
+*.secret
+.env
+settings.json
+settings.local.json
+invoice*.json
+!examples/invoice.json
+
+# OS / editor noise
+.DS_Store
+*.swp
